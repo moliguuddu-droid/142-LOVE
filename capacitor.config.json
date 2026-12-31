@@ -1,0 +1,8 @@
+{
+  "appId": "com.love142.nisha",
+  "appName": "142 LOVE",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
